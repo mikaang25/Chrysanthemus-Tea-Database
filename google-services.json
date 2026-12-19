@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "118683780318",
+    "firebase_url": "https://chrysanthemus-tea-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "chrysanthemus-tea",
+    "storage_bucket": "chrysanthemus-tea.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:118683780318:android:a9deb720c2092e9daaee4f",
+        "android_client_info": {
+          "package_name": "com.example.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAQCIXFtb4guuZSCmIiycO1eCQtHgXvWcI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

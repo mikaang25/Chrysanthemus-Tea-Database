@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#24205B"
+    android:padding="20dp">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saved Entries"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/bg_login_box"
+        android:padding="20dp">
+
+
+        <EditText
+            android:id="@+id/etInput1"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_login_input"
+            android:hint="Enter first text"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#24205B"
+            android:textColorHint="#888888"
+            android:textSize="16sp"
+            android:layout_marginBottom="12dp" />
+
+
+        <EditText
+            android:id="@+id/etInput2"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_login_input"
+            android:hint="Enter second text"
+            android:inputType="text"
+            android:paddingHorizontal="16dp"
+            android:textColor="#24205B"
+            android:textColorHint="#888888"
+            android:textSize="16sp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- Submit Button using your custom button style -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_login_button"
+            android:text="Submit"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp" />
+
+        <!-- ListView for Saved Entries -->
+        <ListView
+            android:id="@+id/listViewEntries"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_login_input"
+            android:padding="8dp"
+            android:divider="#E0E0E0"
+            android:dividerHeight="1dp"
+            android:layout_marginBottom="16dp" />
+
+        <!-- View Button using your custom button style -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnView"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/bg_login_button"
+            android:text="VIEW"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</LinearLayout>
